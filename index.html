@@ -305,437 +305,460 @@
 </div>
 
 <script>
-const baseQuizData = [
+    const baseQuizData = [
     // ================= 45 STANDARD MCQS (Q1 - Q45) =================
+    // Block 1 (0, 1, 2, 3)
     // 1 (a: 0)
     {
-        qE: "In which year was the world's first commercial microprocessor, the Intel 4004, launched?",
-        qT: "உலகின் முதல் வணிக நுண்செயலியான இன்டெல் 4004 எந்த ஆண்டு அறிமுகப்படுத்தப்பட்டது?",
-        oE: ["1971", "1960", "1985", "1945"],
-        oT: ["1971", "1960", "1985", "1945"],
+        qE: "Who was crowned Miss Universe India 2026 at the finale held in Jaipur, Rajasthan?",
+        qT: "ராஜஸ்தானின் ஜெய்ப்பூரில் நடைபெற்ற இறுதிப் போட்டியில் மிஸ் யுனிவர்ஸ் இந்தியா 2026 பட்டம் வென்றவர் யார்?",
+        oE: ["Kaziah Liz Mejo", "Vaishnavi Ganesh", "Annapurni Subramaniam", "Varsha Ashok Aglawe"],
+        oT: ["கசியா லிஸ் மேஜோ", "வைஷ்ணவி கணேஷ்", "அன்னபூர்ணி சுப்பிரமணியம்", "வர்ஷா அசோக் அக்லாவே"],
         a: 0,
-        exp: "The Intel 4004, a 4-bit processor integrating a complete CPU onto a single silicon chip, was officially released on November 15, 1971."
+        exp: "Kaziah Liz Mejo from Kerala won Miss Universe India 2026 and will represent India at the 75th Miss Universe event in Puerto Rico; Vaishnavi Ganesh of Tamil Nadu was 1st Runner-Up."
     },
     // 2 (a: 1)
     {
-        qE: "Which indigenous microprocessor, launched in 2025, marked a milestone as India's first 1.0 GHz, 64-bit dual-core processor?",
-        qT: "2025-இல் அறிமுகப்படுத்தப்பட்டு, இந்தியாவின் முதல் 1.0 ஜிகாஹெர்ட்ஸ், 64-பிட் இரட்டைக் கோர் செயலியாக மைல்கல் படைத்த உள்நாட்டு நுண்செயலி எது?",
-        oE: ["VEGA-64", "DHRUV64", "BHARAT-Core 64", "SHAKTI-X64"],
-        oT: ["வேகா-64", "துருவ்64", "பாரத்-கோர் 64", "சக்தி-எக்ஸ்64"],
+        qE: "Glaw Lake, designated as India's 101st Ramsar Site, is located in which state?",
+        qT: "இந்தியாவின் 101வது ராம்சார் தளமாக அறிவிக்கப்பட்ட கிளா ஏரி எந்த மாநிலத்தில் அமைந்துள்ளது?",
+        oE: ["Assam", "Arunachal Pradesh", "Manipur", "Sikkim"],
+        oT: ["அசாம்", "அருணாச்சலப் பிரதேசம்", "மணிப்பூர்", "சிக்கிம்"],
         a: 1,
-        exp: "The DHRUV64 microprocessor is India's first indigenous 1.0 GHz, 64-bit dual-core processor designed for servers and high-end computing."
+        exp: "Glaw Lake in Kamlang Tiger Reserve & Wildlife Sanctuary (Lohit District) is the 1st Ramsar Site of Arunachal Pradesh and India's 101st Ramsar Site."
     },
     // 3 (a: 2)
     {
-        qE: "Which institution developed 'SHAKTI', India's first indigenous RISC-V microprocessor?",
-        qT: "இந்தியாவின் முதல் உள்நாட்டு RISC-V நுண்செயலியான 'சக்தி' செயலியை உருவாக்கிய நிறுவனம் எது?",
-        oE: ["C-DAC", "IISc Bengaluru", "IIT Madras", "DRDO"],
-        oT: ["சி-டாக்", "ஐஐஎஸ்சி பெங்களூரு", "ஐஐடி மெட்ராஸ்", "டிஆர்டிஓ"],
+        qE: "Which Indian state has the maximum number of Ramsar Sites?",
+        qT: "இந்தியாவில் அதிக எண்ணிக்கையிலான ராம்சார் தளங்களைக் கொண்ட மாநிலம் எது?",
+        oE: ["Uttar Pradesh", "Arunachal Pradesh", "Tamil Nadu", "Madhya Pradesh"],
+        oT: ["உத்தரப் பிரதேசம்", "அருணாச்சலப் பிரதேசம்", "தமிழ்நாடு", "மத்தியப் பிரதேசம்"],
         a: 2,
-        exp: "SHAKTI was developed by IIT Madras, while the VEGA series of processors was developed by C-DAC."
+        exp: "Tamil Nadu has the maximum Ramsar Sites in India (20 sites), followed by Uttar Pradesh (10 sites)."
     },
     // 4 (a: 3)
     {
-        qE: "Which scenario highlights the 'GIGO' (Garbage In, Garbage Out) limitation of a computer that cannot be overcome by its diligence?",
-        qT: "கணினியின் விடாமுயற்சியால் சமாளிக்க முடியாத 'கார்பேஜ் இன், கார்பேஜ் அவுட்' வரம்பை எந்தச் சூழ்நிலை எடுத்துக்காட்டுகிறது?",
-        oE: ["Booking flights in the morning and writing code in the afternoon", "Performing trillions of calculations per second", "Processing data for 72 hours straight without losing attention", "Generating incorrect output because the initial data entered was flawed"],
-        oT: ["காலையில் விமான டிக்கெட் முன்பதிவு செய்து மாலையில் நிரலாக்கம் செய்வது", "வினாடிக்கு டிரில்லியன் கணக்கான கணக்கீடுகளைச் செய்வது", "கவனம் சிதறாமல் 72 மணி நேரம் தொடர்ந்து தரவைச் செயலாக்குவது", "தவறான தரவு உள்ளிடப்பட்டதால் தவறான வெளியீட்டை உருவாக்குவது"],
+        qE: "On which date was the Ramsar Convention on Wetlands of International Importance signed in Ramsar, Iran?",
+        qT: "ஈரானின் ராம்சாரில் சர்வதேச முக்கியத்துவம் வாய்ந்த ஈரநிலங்களுக்கான ராம்சார் ஒப்பந்தம் எந்தத் தேதியில் கையெழுத்தானது?",
+        oE: ["21 December 1975", "5 June 1972", "15 August 1971", "2 February 1971"],
+        oT: ["டிசம்பர் 21, 1975", "ஜூன் 5, 1972", "ஆகஸ்ட் 15, 1971", "பிப்ரவரி 2, 1971"],
         a: 3,
-        exp: "Because computers have 'No IQ', even with high diligence they faithfully process flawed input to produce flawed output (GIGO)."
+        exp: "The Ramsar Convention was signed on 2 February 1971 and came into force on 21 December 1975."
     },
-    // 5 (a: 0)
+
+    // Block 2 (2, 0, 3, 1)
+    // 5 (a: 2)
     {
-        qE: "Which characteristic represents the ability of a computer to work continuously on repetitive tasks without fatigue or boredom?",
-        qT: "சோர்வு அல்லது சலிப்பு இல்லாமல் ஒரே வேலையைத் தொடர்ந்து செய்யும் கணினியின் திறனை எந்தப் பண்பு குறிக்கிறது?",
-        oE: ["Diligence", "Speed", "Accuracy", "Versatility"],
-        oT: ["விடாமுயற்சி", "வேகம்", "துல்லியம்", "பன்முகத்தன்மை"],
-        a: 0,
-        exp: "Diligence is the ability of a computer to perform repetitive tasks for long periods without getting tired, bored, or losing concentration."
-    },
-    // 6 (a: 1)
-    {
-        qE: "Which characteristic of a computer enables it to perform diverse tasks such as calculations, graphics, and communication?",
-        qT: "கணக்கீடுகள், கிராபிக்ஸ் மற்றும் தகவல் தொடர்பு போன்ற பல்வேறு பணிகளைச் செய்ய கணினிக்கு உதவும் பண்பு எது?",
-        oE: ["Speed", "Versatility", "Accuracy", "Automation"],
-        oT: ["வேகம்", "பன்முகத்தன்மை", "துல்லியம்", "தானியக்கம்"],
-        a: 1,
-        exp: "Versatility refers to a computer's ability to perform completely different types of work seamlessly."
-    },
-    // 7 (a: 2)
-    {
-        qE: "Which characteristic enables a computer to perform millions of complex calculations in a fraction of a second?",
-        qT: "ஒரு வினாடியின் சிறு பகுதிக்குள் மில்லியன் கணக்கான சிக்கலான கணக்கீடுகளைச் செய்ய கணினிக்கு உதவும் பண்பு எது?",
-        oE: ["Versatility", "Accuracy", "Speed", "Storage"],
-        oT: ["பன்முகத்தன்மை", "துல்லியம்", "வேகம்", "சேமிப்பு"],
+        qE: "Which country hosted the 17th Session of the Conference of the Parties (COP17) to the UNCCD?",
+        qT: "பாலைவனமாதலைத் தடுப்பதற்கான ஐ.நா மாநாட்டின் (UNCCD) 17வது அமர்வை எந்த நாடு நடத்தியது?",
+        oE: ["Kazakhstan", "Italy", "Mongolia", "Scotland"],
+        oT: ["கஜகஸ்தான்", "இத்தாலி", "மங்கோலியா", "ஸ்காட்லாந்து"],
         a: 2,
-        exp: "Speed allows computers to process millions of instructions per second, commonly measured in MIPS or FLOPS."
+        exp: "UNCCD COP17 was hosted in Ulaanbaatar, Mongolia, with the theme 'Restoring Land. Restoring Hope.'."
     },
-    // 8 (a: 3)
+    // 6 (a: 0)
     {
-        qE: "Which sector extensively uses computers for online transactions, payroll processing, inventory control, and data analysis?",
-        qT: "ஆன்லைன் பரிவர்த்தனைகள், ஊதியச் செயலாக்கம், சரக்குக் கட்டுப்பாடு மற்றும் தரவுப் பகுப்பாய்விற்கு கணினிகளைப் பெருமளவில் பயன்படுத்தும் துறை எது?",
-        oE: ["Manufacturing Plants", "Research", "Service Industry", "Business and Commerce"],
-        oT: ["உற்பத்தி ஆலைகள்", "ஆராய்ச்சி", "சேவைத் துறை", "வணிகம் மற்றும் வர்த்தகம்"],
-        a: 3,
-        exp: "Business and Commerce relies heavily on computers for payroll, inventory tracking, e-commerce, digital payments, and data analysis."
-    },
-    // 9 (a: 0)
-    {
-        qE: "Which major technological advancement characterizes the fourth generation of computers?",
-        qT: "நான்காம் தலைமுறைக் கணினிகளின் முக்கியத் தொழில்நுட்ப முன்னேற்றம் எது?",
-        oE: ["Microprocessors", "Transistors", "Vacuum tubes", "Integrated circuits"],
-        oT: ["நுண்செயலிகள்", "டிரான்சிஸ்டர்கள்", "வெற்றிடக் குழாய்கள்", "ஒருங்கிணைந்த சுற்றுகள்"],
+        qE: "In which year was the United Nations Convention to Combat Desertification (UNCCD) established?",
+        qT: "பாலைவனமாதலைத் தடுப்பதற்கான ஐக்கிய நாடுகளின் மாநாடு (UNCCD) எந்த ஆண்டு நிறுவப்பட்டது?",
+        oE: ["1994", "1971", "1975", "1985"],
+        oT: ["1994", "1971", "1975", "1985"],
         a: 0,
-        exp: "Fourth-generation computers (1971–present) use microprocessors, integrating thousands of circuits onto a single silicon chip."
+        exp: "UNCCD was established in 1994 and currently has 197 parties."
     },
-    // 10 (a: 1)
+    // 7 (a: 3)
     {
-        qE: "Which generation of computers was defined by the use of Integrated Circuits (ICs)?",
-        qT: "ஒருங்கிணைந்த சுற்றுகளின் பயன்பாட்டால் வரையறுக்கப்பட்ட கணினித் தலைமுறை எது?",
-        oE: ["Second generation", "Third generation", "First generation", "Fourth generation"],
-        oT: ["இரண்டாம் தலைமுறை", "மூன்றாம் தலைமுறை", "முதல் தலைமுறை", "நான்காம் தலைமுறை"],
-        a: 1,
-        exp: "First generation used vacuum tubes, second used transistors, third used Integrated Circuits (ICs), and fourth used microprocessors."
-    },
-    // 11 (a: 2)
-    {
-        qE: "Which of the following directly demonstrates the use of computers in scientific research?",
-        qT: "பின்வருவனவற்றில் அறிவியல் ஆராய்ச்சியில் கணினிகளின் பயன்பாட்டை நேரடியாகக் காட்டுவது எது?",
-        oE: ["Online shopping", "Ticket reservation", "Simulation of experiments", "Word processing"],
-        oT: ["ஆன்லைன் ஷாப்பிங்", "டிக்கெட் முன்பதிவு", "சோதனைகளின் உருவகப்படுத்துதல்", "சொல் செயலாக்கம்"],
-        a: 2,
-        exp: "Simulation of experiments allows scientists to model weather patterns and chemical reactions virtually without physical risks or high costs."
-    },
-    // 12 (a: 3)
-    {
-        qE: "Movie studios using powerful computers to create special effects (CGI) and animations is an application of computers in which field?",
-        qT: "திரைப்பட நிறுவனங்கள் சிறப்பு விளைவுகள் மற்றும் அனிமேஷன்களை உருவாக்க சக்திவாய்ந்த கணினிகளைப் பயன்படுத்துவது எந்தத் துறையின் பயன்பாடாகும்?",
-        oE: ["Accounting", "Scientific research", "Banking", "Entertainment"],
-        oT: ["கணக்கியல்", "அறிவியல் ஆராய்ச்சி", "வங்கித் துறை", "பொழுதுபோக்கு"],
+        qE: "Who became the first woman pilot in India to clear the Fighter Combat Leader (FCL) Course?",
+        qT: "இந்தியாவில் ஃபைட்டர் காம்பாட் லீடர் (FCL) பயிற்சியை நிறைவு செய்த முதல் பெண் விமானி யார்?",
+        oE: ["Avani Chaturvedi", "Mohana Singh", "Shivangi Singh", "Bhawana Kanth"],
+        oT: ["அவனி சதுர்வேதி", "மோகனா சிங்", "சிவாங்கி சிங்", "பாவனா காந்த்"],
         a: 3,
-        exp: "Creating CGI special effects and animations for films falls under the Entertainment industry."
+        exp: "Bhawana Kanth cleared the FCL Course at TACDE, Gwalior, Madhya Pradesh. India's first three female fighter pilots were Bhawana Kanth, Avani Chaturvedi, and Mohana Singh."
     },
-    // 13 (a: 0)
+    // 8 (a: 1)
     {
-        qE: "Who is widely regarded as the 'Father of Computers' for designing the first mechanical computing device?",
-        qT: "முதல் இயந்திரக் கணினி சாதனத்தை வடிவமைத்ததற்காக 'கணினியின் தந்தை' எனப் பரவலாகப் போற்றப்படுபவர் யார்?",
-        oE: ["Charles Babbage", "Blaise Pascal", "Alan Turing", "John von Neumann"],
-        oT: ["சார்லஸ் பாபேஜ்", "பிளைஸ் பாஸ்கல்", "ஆலன் டூரிங்", "ஜான் வான் நியூமன்"],
+        qE: "Where is the Tactics and Air Combat Development Establishment (TACDE), where Bhawana Kanth cleared the FCL Course, located?",
+        qT: "பாவனா காந்த் FCL பயிற்சியை நிறைவு செய்த TACDE மையம் எங்கு அமைந்துள்ளது?",
+        oE: ["Jaipur, Rajasthan", "Gwalior, Madhya Pradesh", "Jhansi, Uttar Pradesh", "Pune, Maharashtra"],
+        oT: ["ஜெய்ப்பூர், ராஜஸ்தான்", "குவாலியர், மத்தியப் பிரதேசம்", "ஜான்சி, உத்தரப் பிரதேசம்", "புனே, மகாராஷ்டிரா"],
+        a: 1,
+        exp: "The Tactics and Air Combat Development Establishment (TACDE) is located in Gwalior, Madhya Pradesh."
+    },
+
+    // Block 3 (1, 3, 0, 2)
+    // 9 (a: 1)
+    {
+        qE: "Which 140-year-old dam in Jhansi, Uttar Pradesh was recognised as a World Heritage Irrigation Structure (WHIS) by ICID?",
+        qT: "உத்தரப் பிரதேசத்தின் ஜான்சியில் உள்ள எந்த 140 ஆண்டுகள் பழமையான அணை ICID-ஆல் உலகப் பாரம்பரிய நீர்ப்பாசன அமைப்பாக அங்கீகரிக்கப்பட்டது?",
+        oE: ["Omkareshwar Dam", "Parichha Dam", "Rihand Dam", "Matatila Dam"],
+        oT: ["ஓம்காரேஷ்வர் அணை", "பரிச்சா அணை", "ரிஹந்த் அணை", "மாதாதிலா அணை"],
+        a: 1,
+        exp: "Parichha Dam in Jhansi, Uttar Pradesh, built across the Betwa River, was recognised as a WHIS by ICID."
+    },
+    // 10 (a: 3)
+    {
+        qE: "Across which river is the Parichha Dam built?",
+        qT: "பரிச்சா அணை எந்த ஆற்றின் குறுக்கே கட்டப்பட்டுள்ளது?",
+        oE: ["Narmada River", "Cauvery River", "Mahanadi River", "Betwa River"],
+        oT: ["நர்மதா ஆறு", "காவிரி ஆறு", "மகாநதி ஆறு", "பெட்வா ஆறு"],
+        a: 3,
+        exp: "Parichha Dam in Jhansi, Uttar Pradesh is built across the Betwa River."
+    },
+    // 11 (a: 0)
+    {
+        qE: "What is the total financial outlay approved for the 'Samudra Manthan' National Offshore Exploration Scheme up to FY 2030–31?",
+        qT: "2030–31 நிதியாண்டு வரை 'சமுத்திர மந்தன்' தேசிய கடல்சார் அகழ்வாய்வுத் திட்டத்திற்கு அங்கீகரிக்கப்பட்ட மொத்த நிதி ஒதுக்கீடு எவ்வளவு?",
+        oE: ["₹84,084 Crore", "₹5,070 Crore", "₹44,610 Crore", "₹70,000 Crore"],
+        oT: ["₹84,084 கோடி", "₹5,070 கோடி", "₹44,610 கோடி", "₹70,000 கோடி"],
         a: 0,
-        exp: "Charles Babbage designed the Analytical Engine in the 1830s, which laid out the fundamental framework of modern computers."
+        exp: "Under the Ministry of Petroleum & Natural Gas, Samudra Manthan has an outlay of ₹84,084 crore for offshore oil & gas exploration."
     },
-    // 14 (a: 1)
+    // 12 (a: 2)
     {
-        qE: "Who invented the 'Pascaline', an early mechanical calculator?",
-        qT: "ஆரம்பகால இயந்திரக் கணக்கீட்டுக் கருவியான 'பாஸ்கலைன்' கருவியைக் கண்டுபிடித்தவர் யார்?",
-        oE: ["Charles Babbage", "Blaise Pascal", "Howard Aiken", "John Atanasoff"],
-        oT: ["சார்லஸ் பாபேஜ்", "பிளைஸ் பாஸ்கல்", "ஹோவர்ட் ஐகன்", "ஜான் அடானாசோஃப்"],
-        a: 1,
-        exp: "Blaise Pascal invented the Pascaline, an early mechanical calculator."
-    },
-    // 15 (a: 2)
-    {
-        qE: "Which of the following best describes a Local Area Network (LAN)?",
-        qT: "பின்வருவனவற்றில் உள்ளூர் பகுதி வலையமைப்பை மிகச் சிறப்பாக விவரிப்பது எது?",
-        oE: ["A storage device used to read optical discs", "A high-capacity compact disc format", "A network covering a small geographical area like an office or school", "A code used to represent characters in numbers"],
-        oT: ["ஆப்டிகல் டிஸ்க்குகளைப் படிக்கப் பயன்படும் சேமிப்பு சாதனம்", "அதிக திறன் கொண்ட குறுவட்டு வடிவம்", "அலுவலகம் அல்லது பள்ளி போன்ற சிறிய புவியியல் பகுதியை உள்ளடக்கிய வலையமைப்பு", "எழுத்துக்களை எண்களாகக் குறிக்கப் பயன்படும் குறியீடு"],
+        qE: "What is India's global rank as a consumer of crude oil?",
+        qT: "கச்சா எண்ணெய் நுகர்வில் உலகளவில் இந்தியாவின் இடம் என்ன?",
+        oE: ["1st largest", "2nd largest", "3rd largest", "4th largest"],
+        oT: ["முதலிடம்", "இரண்டாவது இடம்", "மூன்றாவது இடம்", "நான்காவது இடம்"],
         a: 2,
-        exp: "A LAN interconnects computers within a limited geographical area such as a home, school, laboratory, or office building."
+        exp: "India is the world's 3rd largest consumer of crude oil, with future hydrocarbon potential in Krishna-Godavari, Cauvery, Mahanadi Basin, and the Andaman region."
     },
-    // 16 (a: 3)
+
+    // Block 4 (3, 2, 1, 0)
+    // 13 (a: 3)
     {
-        qE: "Preparing report cards, maintaining student records, and creating question papers belong mainly to which area of computer application?",
-        qT: "மதிப்பெண் பட்டியல்கள் தயாரித்தல், மாணவர் பதிவுகளைப் பராமரித்தல் மற்றும் வினாத்தாள்களை உருவாக்குதல் ஆகியவை கணினிப் பயன்பாட்டின் எந்தப் பிரிவைச் சேர்ந்தவை?",
-        oE: ["Space research", "Business marketing", "Automobile control", "Education administration"],
-        oT: ["விண்வெளி ஆராய்ச்சி", "வணிக சந்தைப்படுத்தல்", "வாகனக் கட்டுப்பாடு", "கல்வி நிர்வாகம்"],
+        qE: "Which football club won the Durand Cup 2026 by defeating Mohun Bagan to claim its 17th title?",
+        qT: "மோகன் பகான் அணியை வீழ்த்தி தனது 17வது டூரண்ட் கோப்பை 2026 பட்டத்தை வென்ற கால்பந்து அணி எது?",
+        oE: ["NorthEast United", "Bengaluru FC", "Kerala Blasters", "East Bengal"],
+        oT: ["நார்த்ஈஸ்ட் யுனைடெட்", "பெங்களூரு எஃப்சி", "கேரளா பிளாஸ்டர்ஸ்", "ஈஸ்ட் பெங்கால்"],
         a: 3,
-        exp: "Managing student databases, drafting exam papers, and preparing report cards are core functions of Education Administration."
+        exp: "East Bengal won its 17th Durand Cup title by defeating Mohun Bagan; Alaaeddine Ajaraie of Morocco (NorthEast United) was top scorer with 9 goals."
     },
+    // 14 (a: 2)
+    {
+        qE: "Who was selected for the 47th Sarala Puraskar 2026 for the Odia poetry collection 'Bishwas De Pruthwi'?",
+        qT: "'பிஸ்வாஸ் தே பிருத்வி' என்ற ஒடியா கவிதைத் தொகுப்பிற்காக 47வது சரளா புரஸ்கார் 2026 விருதுக்குத் தேர்ந்தெடுக்கப்பட்டவர் யார்?",
+        oE: ["Deepak Dhar", "Ashoke Sen", "Dr. Ashutosh Parida", "I. Arumainayagam"],
+        oT: ["தீபக் தர்", "அசோக் சென்", "டாக்டர் அசுதோஷ் பரிதா", "ஐ. அருமைநாயகம்"],
+        a: 2,
+        exp: "Odia poet and former CSIR-IMMT scientist Dr. Ashutosh Parida won the 47th Sarala Puraskar 2026, carrying an award amount of ₹7 lakh."
+    },
+    // 15 (a: 1)
+    {
+        qE: "Who became the first woman Director General of the Geological Survey of India (GSI)?",
+        qT: "இந்திய புவியியல் ஆய்வு மையத்தின் (GSI) முதல் பெண் தலைமை இயக்குநராகப் பொறுப்பேற்றவர் யார்?",
+        oE: ["Annapurni Subramaniam", "Varsha Ashok Aglawe", "Bhawana Kanth", "Neha Nandkumar Chavan"],
+        oT: ["அன்னபூர்ணி சுப்பிரமணியம்", "வர்ஷா அசோக் அக்லாவே", "பாவனா காந்த்", "நேகா நந்தகுமார் சவான்"],
+        a: 1,
+        exp: "Varsha Ashok Aglawe became the first woman Director General of GSI (established in 1851, headquartered in Kolkata, under Ministry of Mines)."
+    },
+    // 16 (a: 0)
+    {
+        qE: "Where is the headquarters of the Geological Survey of India (GSI) located?",
+        qT: "இந்திய புவியியல் ஆய்வு மையத்தின் (GSI) தலைமையகம் எங்கு அமைந்துள்ளது?",
+        oE: ["Kolkata", "New Delhi", "Bengaluru", "Gwalior"],
+        oT: ["கொல்கத்தா", "புதுடெல்லி", "பெங்களூரு", "குவாலியர்"],
+        a: 0,
+        exp: "GSI was established in 1851, is headquartered in Kolkata, and functions under the Ministry of Mines."
+    },
+
+    // Block 5 (0, 2, 1, 3)
     // 17 (a: 0)
     {
-        qE: "Which IEEE standard is commonly used for wired Ethernet Local Area Networks (LANs)?",
-        qT: "கம்பி இணைப்பு ஈதர்நெட் உள்ளூர் பகுதி வலையமைப்புகளுக்குப் பொதுவாகப் பயன்படுத்தப்படும் IEEE தரநிலை எது?",
-        oE: ["IEEE 802.3", "IEEE 802.11", "IEEE 802.15", "IEEE 802.16"],
-        oT: ["IEEE 802.3", "IEEE 802.11", "IEEE 802.15", "IEEE 802.16"],
+        qE: "Which Indian physicist won the prestigious 2026 ICTP Dirac Medal?",
+        qT: "2026 ICTP டிராக் பதக்கத்தை வென்ற இந்திய இயற்பியலாளர் யார்?",
+        oE: ["Deepak Dhar", "Ashoke Sen", "Annapurni Subramaniam", "Ashutosh Parida"],
+        oT: ["தீபக் தர்", "அசோக் சென்", "அன்னபூர்ணி சுப்பிரமணியம்", "அசுதோஷ் பரிதா"],
         a: 0,
-        exp: "IEEE 802.3 defines wired Ethernet LANs, specifying physical layer and MAC sublayer connectivity."
+        exp: "Physicist Deepak Dhar (Padma Bhushan 2023) won the 2026 ICTP Dirac Medal alongside Bernard Derrida, Marc Mézard, and Haim Sompolinsky."
     },
-    // 18 (a: 1)
+    // 18 (a: 2)
     {
-        qE: "Which IEEE standard is used for wireless personal area networks (WPANs) such as Bluetooth?",
-        qT: "புளூடூத் போன்ற கம்பியில்லா தனிநபர் பகுதி வலையமைப்புகளுக்குப் பயன்படுத்தப்படும் IEEE தரநிலை எது?",
-        oE: ["IEEE 802.3", "IEEE 802.15", "IEEE 802.11", "IEEE 802.16"],
-        oT: ["IEEE 802.3", "IEEE 802.15", "IEEE 802.11", "IEEE 802.16"],
-        a: 1,
-        exp: "IEEE 802.15 is for WPANs like Bluetooth, IEEE 802.11 is for Wi-Fi, and IEEE 802.16 is for WiMAX."
-    },
-    // 19 (a: 2)
-    {
-        qE: "Which of the following was the first fully functional large-scale automatic electro-mechanical computer, completed in 1944?",
-        qT: "1944-இல் நிறைவடைந்த முதல் முழுமையாகச் செயல்படும் பெரிய அளவிலான தானியங்கி மின்-இயந்திரக் கணினி எது?",
-        oE: ["ENIAC", "EDVAC", "Mark I", "UNIVAC"],
-        oT: ["எனியாக்", "எட்வாக்", "மார்க் I", "யுனிவாக்"],
+        qE: "Who was the first Indian scientist to win the ICTP Dirac Medal?",
+        qT: "ICTP டிராக் பதக்கத்தை வென்ற முதல் இந்திய விஞ்ஞானி யார்?",
+        oE: ["Deepak Dhar", "C. V. Raman", "Ashoke Sen", "Vikram Sarabhai"],
+        oT: ["தீபக் தர்", "சி. வி. ராமன்", "அசோக் சென்", "விக்ரம் சாராபாய்"],
         a: 2,
-        exp: "The Harvard Mark I (Automatic Sequence Controlled Calculator), completed in 1944 by Howard Aiken, was the first electro-mechanical computer."
+        exp: "Ashoke Sen was the first Indian winner of the ICTP Dirac Medal, awarded by the Abdus Salam ICTP in Italy."
+    },
+    // 19 (a: 1)
+    {
+        qE: "Who received the Vikram Sarabhai Medal for 2026 awarded jointly by COSPAR and ISRO?",
+        qT: "COSPAR மற்றும் இஸ்ரோ இணைந்து வழங்கிய 2026 விக்ரம் சாராபாய் பதக்கத்தைப் பெற்றவர் யார்?",
+        oE: ["Varsha Ashok Aglawe", "Annapurni Subramaniam", "Deepak Dhar", "Kaziah Liz Mejo"],
+        oT: ["வர்ஷா அசோக் அக்லாவே", "அன்னபூர்ணி சுப்பிரமணியம்", "தீபக் தர்", "கசியா லிஸ் மேஜோ"],
+        a: 1,
+        exp: "Annapurni Subramaniam, Director of the Indian Institute of Astrophysics (IIA), Bengaluru, received the Vikram Sarabhai Medal 2026 at the 46th COSPAR Scientific Assembly in Italy."
     },
     // 20 (a: 3)
     {
-        qE: "Which computing pioneer is credited with the concept of 'stored-program architecture', where both instructions and data are held in the same memory?",
-        qT: "நிரல் கட்டளைகள் மற்றும் தரவு இரண்டும் ஒரே நினைவகத்தில் சேமிக்கப்படும் 'சேமிக்கப்பட்ட-நிரல் கட்டமைப்பு' கருத்தை வழங்கிய முன்னோடி யார்?",
-        oE: ["Blaise Pascal", "Alan Turing", "Charles Babbage", "John von Neumann"],
-        oT: ["பிளைஸ் பாஸ்கல்", "ஆலன் டூரிங்", "சார்லஸ் பாபேஜ்", "ஜான் வான் நியூமன்"],
+        qE: "How many sportspersons were selected for the Arjuna Award 2025?",
+        qT: "2025 அர்ஜுனா விருதுக்கு எத்தனை விளையாட்டு வீரர்கள் தேர்ந்தெடுக்கப்பட்டனர்?",
+        oE: ["10", "13", "20", "17"],
+        oT: ["10", "13", "20", "17"],
         a: 3,
-        exp: "John von Neumann proposed the stored-program architecture (Von Neumann architecture) that forms the basis of nearly all modern computers."
+        exp: "17 sportspersons were selected for the Arjuna Award 2025 by the selection committee chaired by former Supreme Court Judge Justice Arun Kumar Mishra."
     },
-    // 21 (a: 0)
+
+    // Block 6 (1, 0, 3, 2)
+    // 21 (a: 1)
     {
-        qE: "Which machine was designed by Charles Babbage in the 1830s incorporating an Arithmetic Logic Unit, control flow, and integrated memory?",
-        qT: "1830-களில் எண்கணித தர்க்க அலகு, கட்டுப்பாட்டு ஓட்டம் மற்றும் ஒருங்கிணைந்த நினைவகத்துடன் சார்லஸ் பாபேஜ் வடிவமைத்த இயந்திரம் எது?",
-        oE: ["Analytical Engine", "Atanasoff-Berry Computer", "UNIVAC", "ENIAC"],
-        oT: ["பகுப்பாய்வு இயந்திரம்", "அடானாசோஃப்-பெர்ரி கணினி", "யுனிவாக்", "எனியாக்"],
-        a: 0,
-        exp: "Charles Babbage designed the Analytical Engine in the 1830s as the first proposed general-purpose mechanical computer."
-    },
-    // 22 (a: 1)
-    {
-        qE: "Which computer was the first commercial electronic digital computer?",
-        qT: "முதல் வணிக மின்னணு டிஜிட்டல் கணினி எது?",
-        oE: ["ENIAC", "UNIVAC", "Mark I", "EDVAC"],
-        oT: ["எனியாக்", "யுனிவாக்", "மார்க் I", "எட்வாக்"],
+        qE: "Who chaired the selection committee for the National Sports Awards 2025?",
+        qT: "2025 தேசிய விளையாட்டு விருதுகளுக்கான தேர்வுக் குழுவிற்குத் தலைமை தாங்கியவர் யார்?",
+        oE: ["Justice Dipak Misra", "Justice Arun Kumar Mishra", "Justice Surya Kant", "Justice N. V. Ramana"],
+        oT: ["நீதிபதி தீபக் மிஸ்ரா", "நீதிபதி அருண் குமார் மிஸ்ரா", "நீதிபதி சூர்யா காந்த்", "நீதிபதி என். வி. ரமணா"],
         a: 1,
-        exp: "UNIVAC (Universal Automatic Computer) was the first commercial electronic digital computer, while ENIAC (1945) was the first general-purpose fully electronic digital computer."
+        exp: "Former Supreme Court Judge Justice Arun Kumar Mishra chaired the selection committee for the National Sports Awards 2025."
     },
-    // 23 (a: 2)
+    // 22 (a: 0)
     {
-        qE: "Which of the following is a classic example of computer application in the service industry?",
-        qT: "பின்வருவனவற்றில் சேவைத் துறையில் கணினிப் பயன்பாட்டிற்குச் சிறந்த உதாரணம் எது?",
-        oE: ["Heart surgery monitoring", "Spacecraft navigation", "Automated ticket booking", "Automated car manufacturing"],
-        oT: ["இதய அறுவை சிகிச்சை கண்காணிப்பு", "விண்கல வழிகாட்டுதல்", "தானியங்கி டிக்கெட் முன்பதிவு", "தானியங்கி கார் உற்பத்தி"],
-        a: 2,
-        exp: "Automated ticket booking belongs to the service industry (hospitality, tourism, and transport)."
-    },
-    // 24 (a: 3)
-    {
-        qE: "Which of the following applications are supercomputers primarily used for?",
-        qT: "சூப்பர் கம்ப்யூட்டர்கள் முதன்மையாகப் பின்வரும் எந்தப் பயன்பாட்டிற்குப் பயன்படுத்தப்படுகின்றன?",
-        oE: ["Word processing", "Internet browsing", "Office automation", "Complex mathematical calculations"],
-        oT: ["சொல் செயலாக்கம்", "இணைய உலாவல்", "அலுவலக தானியக்கம்", "சிக்கலான கணிதக் கணக்கீடுகள்"],
-        a: 3,
-        exp: "Supercomputers are designed for massive mathematical calculations such as weather forecasting, climate modeling, quantum mechanics, and nuclear fusion."
-    },
-    // 25 (a: 0)
-    {
-        qE: "A Local Area Network (LAN) enables resource sharing by connecting devices to the network medium through which specialized adapter?",
-        qT: "உள்ளூர் பகுதி வலையமைப்பில் சாதனங்களை வலையமைப்பு ஊடகத்துடன் இணைத்து வளப் பகிர்வுக்கு உதவும் சிறப்பு அடாப்டர் எது?",
-        oE: ["Network Interface Card", "Read-Only Memory", "Graphics Processing Unit", "Central Processing Unit"],
-        oT: ["நெட்வொர்க் இன்டர்ஃபேஸ் கார்டு", "படிக்க மட்டுமேயான நினைவகம்", "கிராபிக்ஸ் செயலாக்க அலகு", "மையச் செயலாக்க அலகு"],
+        qE: "Who won the Arjuna Award (Lifetime) 2025 in Football?",
+        qT: "கால்பந்து பிரிவில் 2025 அர்ஜுனா வாழ்நாள் சாதனையாளர் விருதை வென்றவர் யார்?",
+        oE: ["I. Arumainayagam", "Parveer Singh", "Virender Kumar", "Chhote Lal Yadav"],
+        oT: ["ஐ. அருமைநாயகம்", "பர்வீர் சிங்", "வீரேந்தர் குமார்", "சோட்டே லால் யாதவ்"],
         a: 0,
-        exp: "A Network Interface Card (NIC) is the hardware component installed in a computer to provide a dedicated connection to a network like a LAN."
+        exp: "I. Arumainayagam won the Arjuna Award (Lifetime) 2025 in Football."
+    },
+    // 23 (a: 3)
+    {
+        qE: "Which organisation won the Rashtriya Khel Protsahan Puraskar 2025?",
+        qT: "2025 ராஷ்ட்ரிய கேல் புரோத்ஸாஹன் புரஸ்கார் விருதை வென்ற அமைப்பு எது?",
+        oE: ["Sports Authority of India", "Indian Olympic Association", "Reliance Foundation", "Army Paralympic Node, Pune"],
+        oT: ["இந்திய விளையாட்டு ஆணையம்", "இந்திய ஒலிம்பிக் சங்கம்", "ரிலையன்ஸ் அறக்கட்டளை", "ராணுவ பாராலிம்பிக் மையம், புனே"],
+        a: 3,
+        exp: "Army Paralympic Node, Pune received the Rashtriya Khel Protsahan Puraskar 2025."
+    },
+    // 24 (a: 2)
+    {
+        qE: "Which city hosted the 23rd Commonwealth Games 2026?",
+        qT: "23வது காமன்வெல்த் விளையாட்டுப் போட்டிகள் 2026 எந்த நகரத்தில் நடைபெற்றன?",
+        oE: ["Birmingham, England", "Melbourne, Australia", "Glasgow, Scotland", "Toronto, Canada"],
+        oT: ["பர்மிங்காம், இங்கிலாந்து", "மெல்போர்ன், ஆஸ்திரேலியா", "கிளாஸ்கோ, ஸ்காட்லாந்து", "டொராண்டோ, கனடா"],
+        a: 2,
+        exp: "The 23rd Commonwealth Games 2026 were hosted in Glasgow, Scotland, featuring 10 sports under the motto 'Sport is Just the Beginning'."
+    },
+
+    // Block 7 (3, 1, 2, 0)
+    // 25 (a: 3)
+    {
+        qE: "What was the official mascot of the 23rd Commonwealth Games 2026 in Glasgow?",
+        qT: "கிளாஸ்கோவில் நடைபெற்ற 23வது காமன்வெல்த் விளையாட்டுப் போட்டிகள் 2026-இன் அதிகாரப்பூர்வ சின்னம் (Mascot) எது?",
+        oE: ["Perry", "Borobi", "Shera", "Finnie"],
+        oT: ["பெர்ரி", "போரோபி", "ஷேரா", "ஃபின்னி"],
+        a: 3,
+        exp: "Finnie, a unicorn (the national animal of Scotland), was the official mascot of CWG 2026."
     },
     // 26 (a: 1)
     {
-        qE: "Which hardware component is non-volatile memory primarily used to store firmware in a computer?",
-        qT: "கணினியில் ஃபார்ம்வேரைச் சேமிக்க முதன்மையாகப் பயன்படுத்தப்படும் அழியா நினைவக வன்பொருள் கூறு எது?",
-        oE: ["GPU", "ROM", "NIC", "ALU"],
-        oT: ["ஜிபியு", "ஆர்ஓஎம்", "என்ஐசி", "ஏஎல்யு"],
+        qE: "How many total medals did India win at the 23rd Commonwealth Games 2026 to finish 4th in the medal tally?",
+        qT: "23வது காமன்வெல்த் விளையாட்டுப் போட்டிகள் 2026-இல் 4வது இடத்தைப் பிடிக்க இந்தியா மொத்தம் எத்தனை பதக்கங்களை வென்றது?",
+        oE: ["35", "39", "45", "62"],
+        oT: ["35", "39", "45", "62"],
         a: 1,
-        exp: "Read-Only Memory (ROM) is non-volatile memory used to store firmware, while GPU renders images/video and CPU executes instructions."
+        exp: "India won 39 medals (13 Gold, 17 Silver, 9 Bronze) to finish 4th behind Australia (171), England (110), and Canada (62)."
     },
     // 27 (a: 2)
     {
-        qE: "During group project file sharing in a classroom, a LAN directly connects which devices?",
-        qT: "வகுப்பறையில் குழுத் திட்டக் கோப்புப் பகிர்வின் போது, உள்ளூர் பகுதி வலையமைப்பு எந்தச் சாதனங்களை நேரடியாக இணைக்கிறது?",
-        oE: ["Global internet servers across continents", "Satellite phones for remote areas", "Local computers within the same building", "Devices paired over Bluetooth only"],
-        oT: ["கண்டங்களுக்கு இடையிலான உலகளாவிய இணையச் சேவையகங்கள்", "தொலைதூரப் பகுதிகளுக்கான செயற்கைக்கோள் தொலைபேசிகள்", "ஒரே கட்டிடத்திற்குள் உள்ள உள்ளூர் கணினிகள்", "புளூடூத் மூலம் மட்டுமே இணைக்கப்பட்ட சாதனங்கள்"],
+        qE: "Who were India's opening and closing ceremony flag-bearers at the 23rd Commonwealth Games 2026 respectively?",
+        qT: "23வது காமன்வெல்த் விளையாட்டுப் போட்டிகள் 2026-இன் தொடக்க மற்றும் நிறைவு விழாக்களில் இந்தியக் கொடியை ஏந்திச் சென்றவர்கள் முறையே யார்?",
+        oE: ["Neeraj Chopra and Lovlina Borgohain", "Mirabai Chanu and Neeraj Chopra", "Mirabai Chanu and Jaismine Lamboria", "Jaismine Lamboria and Jhandu Kumar"],
+        oT: ["நீரஜ் சோப்ரா மற்றும் லவ்லினா போர்கோஹெய்ன்", "மீராபாய் சானு மற்றும் நீரஜ் சோப்ரா", "மீராபாய் சானு மற்றும் ஜாஸ்மின் லம்போரியா", "ஜாஸ்மின் லம்போரியா மற்றும் ஜண்டு குமார்"],
         a: 2,
-        exp: "A LAN directly connects local computers, printers, and devices within the same building or campus."
+        exp: "Mirabai Chanu was the opening ceremony flag-bearer and Jaismine Lamboria was the closing ceremony flag-bearer."
     },
-    // 28 (a: 3)
+    // 28 (a: 0)
     {
-        qE: "Which characteristic enables a computer to start and complete a series of tasks automatically without human intervention once programmed?",
-        qT: "ஒருமுறை நிரலிடப்பட்ட பிறகு மனிதத் தலையீடு இன்றி தானாகவே பணிகளைத் தொடங்கி முடிக்கும் கணினியின் பண்பு எது?",
-        oE: ["Diligence", "Portability", "Accuracy", "Automation"],
-        oT: ["விடாமுயற்சி", "எடுத்துச் செல்லும் தன்மை", "துல்லியம்", "தானியக்கம்"],
-        a: 3,
-        exp: "Automation allows a computer to execute a sequence of operations automatically once the program is loaded."
-    },
-    // 29 (a: 0)
-    {
-        qE: "A computer lab server handling login requests from many students simultaneously without confusion mainly highlights which characteristic?",
-        qT: "கணினி ஆய்வகச் சேவையகம் பல மாணவர்களின் உள்நுழைவு கோரிக்கைகளைக் குழப்பமின்றி ஒரே நேரத்தில் கையாள்வது எந்தப் பண்பை முக்கியமாகக் காட்டுகிறது?",
-        oE: ["Multitasking and reliability", "Lack of memory", "Versatility only", "Portability"],
-        oT: ["பல்பணி மற்றும் நம்பகத்தன்மை", "நினைவகப் பற்றாக்குறை", "பன்முகத்தன்மை மட்டும்", "எடுத்துச் செல்லும் தன்மை"],
+        qE: "Who won India's first-ever Judo Gold medal at the Commonwealth Games during CWG 2026?",
+        qT: "2026 காமன்வெல்த் போட்டிகளில் ஜூடோ பிரிவில் இந்தியாவின் முதல் தங்கப் பதக்கத்தை வென்றவர் யார்?",
+        oE: ["Jamila Dey", "Harsh Singh", "Unnati Sharma", "Yamini Maurya"],
+        oT: ["ஜமீலா தேய்", "ஹர்ஷ் சிங்", "உன்னதி சர்மா", "யாமினி மௌரியா"],
         a: 0,
-        exp: "Handling multiple simultaneous login requests demonstrates multitasking, and doing so without errors demonstrates reliability."
+        exp: "Jamila Dey (Women's 48kg) won India's 1st Judo Gold at CWG, while Harsh Singh (Men's 90kg) won India's 1st male Judo Gold at CWG."
     },
-    // 30 (a: 1)
+
+    // Block 8 (2, 3, 0, 1)
+    // 29 (a: 2)
     {
-        qE: "As computer generations progressed from the first to the fifth generation, which trend has generally been true?",
-        qT: "முதல் தலைமுறையிலிருந்து ஐந்தாம் தலைமுறை வரை கணினித் தலைமுறைகள் முன்னேறியபோது, பொதுவாக உண்மையாக இருந்த போக்கு எது?",
-        oE: ["Computers lost memory capacity", "Computers became smaller and faster", "Computers stopped using electricity", "Computers became larger and slower"],
-        oT: ["கணினிகள் நினைவகத் திறனை இழந்தன", "கணினிகள் சிறியதாகவும் வேகமானதாகவும் மாறின", "கணினிகள் மின்சாரத்தைப் பயன்படுத்துவதை நிறுத்தின", "கணினிகள் பெரியதாகவும் மெதுவானதாகவும் மாறின"],
-        a: 1,
-        exp: "Across generations, computers consistently became smaller in physical size, faster in processing speed, more energy-efficient, and more affordable."
-    },
-    // 31 (a: 2)
-    {
-        qE: "In which field are computers extensively used for weather forecasting, climate modeling, and satellite data processing?",
-        qT: "வானிலை முன்னறிவிப்பு, காலநிலை மாதிரியாக்கம் மற்றும் செயற்கைக்கோள் தரவுச் செயலாக்கம் ஆகியவற்றிற்குக் கணினிகள் எந்தத் துறையில் பெருமளவில் பயன்படுத்தப்படுகின்றன?",
-        oE: ["Sports Training", "Entertainment", "Space and Meteorology", "Agriculture"],
-        oT: ["விளையாட்டுப் பயிற்சி", "பொழுதுபோக்கு", "விண்வெளி மற்றும் வானிலையியல்", "வேளாண்மை"],
+        qE: "Who won India's very first medal (a Bronze in Para Powerlifting) at the 2026 Commonwealth Games?",
+        qT: "2026 காமன்வெல்த் போட்டிகளில் இந்தியாவின் முதல் பதக்கத்தை (பாரா பவர்லிஃப்டிங்கில் வெண்கலம்) வென்றவர் யார்?",
+        oE: ["Tejaswin Shankar", "Gulveer Singh", "Jhandu Kumar", "Soman Rana"],
+        oT: ["தேஜஸ்வின் சங்கர்", "குல்வீர் சிங்", "ஜண்டு குமார்", "சோமன் ராணா"],
         a: 2,
-        exp: "Space and Meteorology rely heavily on supercomputers for real-time weather forecasting, simulation, and satellite data analysis."
+        exp: "Jhandu Kumar won India's 1st medal (Bronze in Para Powerlifting Heavyweight), while Mirabai Chanu won India's 1st Gold medal."
     },
-    // 32 (a: 3)
+    // 30 (a: 3)
     {
-        qE: "What does the abbreviation 'ASCII' stand for in computing?",
-        qT: "கணினியியலில் 'ASCII' என்ற சுருக்கத்தின் விரிவாக்கம் என்ன?",
-        oE: ["Advanced System for Communication Interface", "American Standard Communication for Input and Interface", "Automated System Code for Internet Interchange", "American Standard Code for Information Interchange"],
-        oT: ["அட்வான்ஸ்டு சிஸ்டம் ஃபார் கம்யூனிகேஷன் இன்டர்ஃபேஸ்", "அமெரிக்கன் ஸ்டாண்டர்ட் கம்யூனிகேஷன் ஃபார் இன்புட் அண்ட் இன்டர்ஃபேஸ்", "ஆட்டோமேட்டட் சிஸ்டம் கோட் ஃபார் இன்டர்நெட் இன்டர்சேஞ்ச்", "அமெரிக்கன் ஸ்டாண்டர்ட் கோட் ஃபார் இன்ஃபர்மேஷன் இன்டர்சேஞ்ச்"],
+        qE: "In which sport did India win the highest number of Gold medals (7 Golds) at the 2026 Commonwealth Games?",
+        qT: "2026 காமன்வெல்த் போட்டிகளில் இந்தியா அதிகபட்சமாக 7 தங்கப் பதக்கங்களை எந்த விளையாட்டில் வென்றது?",
+        oE: ["Athletics", "Weightlifting", "Judo", "Boxing"],
+        oT: ["தடகளம்", "பளுதூக்குதல்", "ஜூடோ", "குத்துச்சண்டை"],
         a: 3,
-        exp: "ASCII stands for American Standard Code for Information Interchange, a standard character encoding format for electronic communication."
+        exp: "India won 7 Gold medals in Boxing (10 total), while Athletics yielded the most overall medals (16 total: 3 Gold, 7 Silver, 6 Bronze)."
     },
+    // 31 (a: 0)
+    {
+        qE: "Which medal did Neeraj Chopra win in Men's Javelin Throw at the 2026 Commonwealth Games?",
+        qT: "2026 காமன்வெல்த் போட்டிகளில் ஆடவர் ஈட்டி எறிதல் பிரிவில் நீரஜ் சோப்ரா வென்ற பதக்கம் எது?",
+        oE: ["Silver Medal", "Gold Medal", "Bronze Medal", "Fourth Place"],
+        oT: ["வெள்ளிப் பதக்கம்", "தங்கப் பதக்கம்", "வெண்கலப் பதக்கம்", "நான்காவது இடம்"],
+        a: 0,
+        exp: "Neeraj Chopra won the Silver medal in Javelin Throw at CWG 2026, while Yashvir Singh won Bronze."
+    },
+    // 32 (a: 1)
+    {
+        qE: "What is the name of the Indian Navy's first indigenous Multi-Purpose Vessel built by Larsen & Toubro (L&T)?",
+        qT: "லார்சன் & டூப்ரோ (L&T) நிறுவனத்தால் கட்டப்பட்ட இந்தியக் கடற்படையின் முதல் உள்நாட்டுப் பல்நோக்குக் கப்பலின் பெயர் என்ன?",
+        oE: ["Sagar Manthan", "Samarthak", "Suryapath", "Samudra Manthan"],
+        oT: ["சாகர் மந்தன்", "சமர்தக்", "சூர்யபத்", "சமுத்திர மந்தன்"],
+        a: 1,
+        exp: "Samarthak, built by L&T, is the Indian Navy's first indigenous Multi-Purpose Vessel."
+    },
+
+    // Block 9 (0, 3, 2, 1)
     // 33 (a: 0)
     {
-        qE: "What does the abbreviation 'MAN' stand for in computer networking?",
-        qT: "கணினி வலையமைப்பில் 'MAN' என்ற சுருக்கத்தின் விரிவாக்கம் என்ன?",
-        oE: ["Metropolitan Area Network", "Medium Access Network", "Mobile Area Network", "Main Access Node"],
-        oT: ["மெட்ரோபாலிட்டன் ஏரியா நெட்வொர்க்", "மீடியம் ஆக்சஸ் நெட்வொர்க்", "மொபைல் ஏரியா நெட்வொர்க்", "மெயின் ஆக்சஸ் நோட்"],
+        qE: "Who became the new King of Norway?",
+        qT: "நார்வேயின் புதிய மன்னராகப் பதவியேற்றவர் யார்?",
+        oE: ["Haakon VIII", "Harald V", "Olav VI", "Frederik X"],
+        oT: ["எட்டாம் ஹாக்கோன்", "ஐந்தாம் ஹரால்ட்", "ஆறாம் ஓலாவ்", "பத்தாம் ஃபிரடெரிக்"],
         a: 0,
-        exp: "MAN stands for Metropolitan Area Network, connecting multiple LANs across a city or large campus, typically using fiber optics."
+        exp: "Haakon VIII became the new King of Norway."
     },
-    // 34 (a: 1)
+    // 34 (a: 3)
     {
-        qE: "What does 'GUI' stand for in the context of modern operating systems like Windows, macOS, and Android?",
-        qT: "விண்டோஸ், மேக்ஓஎஸ் மற்றும் ஆண்ட்ராய்டு போன்ற நவீன இயக்க முறைமைகளில் 'GUI' என்பதன் விரிவாக்கம் என்ன?",
-        oE: ["Graphical Unix Integration", "Graphical User Interface", "Global Utility Interface", "General User Instruction"],
-        oT: ["கிராபிக்கல் யூனிக்ஸ் இன்டெக்ரேஷன்", "கிராபிக்கல் யூசர் இன்டர்ஃபேஸ்", "குளோபல் யூட்டிலிட்டி இன்டர்ஃபேஸ்", "ஜெனரல் யூசர் இன்ஸ்ட்ரக்ஷன்"],
-        a: 1,
-        exp: "GUI stands for Graphical User Interface, enabling users to interact with devices through icons and visual indicators instead of text commands."
+        qE: "Which is India's largest floating solar park, located on the Narmada River in Madhya Pradesh?",
+        qT: "மத்தியப் பிரதேசத்தில் நர்மதா ஆற்றின் மீது அமைந்துள்ள இந்தியாவின் மிகப்பெரிய மிதக்கும் சூரிய மின்சக்திப் பூங்கா எது?",
+        oE: ["Bhadla Solar Park", "Pavagada Solar Park", "Parichha Solar Park", "Omkareshwar Floating Solar Park"],
+        oT: ["பாட்லா சூரிய பூங்கா", "பாவகடா சூரிய பூங்கா", "பரிச்சா சூரிய பூங்கா", "ஓம்காரேஷ்வர் மிதக்கும் சூரிய பூங்கா"],
+        a: 3,
+        exp: "Omkareshwar Floating Solar Park (Narmada River, MP) is India's largest floating solar park, while Bhadla Solar Park (Rajasthan) is India's largest solar park."
     },
     // 35 (a: 2)
     {
-        qE: "A functional computer system operates on the IPO cycle, which mainly includes which three core components?",
-        qT: "ஒரு செயல்பாட்டுக் கணினி அமைப்பு இயங்கும் IPO சுழற்சியில் உள்ள மூன்று முக்கியக் கூறுகள் எவை?",
-        oE: ["Mouse, CPU, Mobile", "CPU, Scanner, Air Conditioner", "Input, Processing, Output", "Monitor, USB, Light"],
-        oT: ["மவுஸ், சிபியு, மொபைல்", "சிபியு, ஸ்கேனர், ஏர் கண்டிஷனர்", "உள்ளீடு, செயலாக்கம், வெளியீடு", "மானிட்டர், யுஎஸ்பி, ஒளி"],
+        qE: "How much solar capacity did India add in FY 2024–25?",
+        qT: "2024–25 நிதியாண்டில் இந்தியா எவ்வளவு சூரிய மின்சக்தித் திறனைச் சேர்த்தது?",
+        oE: ["25.50 GW", "35.20 GW", "44.61 GW", "50.70 GW"],
+        oT: ["25.50 ஜிகாவாட்", "35.20 ஜிகாவாட்", "44.61 ஜிகாவாட்", "50.70 ஜிகாவாட்"],
         a: 2,
-        exp: "A computer system operates on the Input–Processing–Output (IPO) cycle."
+        exp: "India added 44.61 GW of solar capacity in FY 2024–25 and aims for Net Zero carbon emissions by 2070."
     },
-    // 36 (a: 3)
+    // 36 (a: 1)
     {
-        qE: "In the context of Local Area Networks, what is the primary purpose of a MAC (Media Access Control) address?",
-        qT: "உள்ளூர் பகுதி வலையமைப்புகளில் MAC முகவரியின் முதன்மை நோக்கம் என்ன?",
-        oE: ["To specify the network protocol used for communication", "To define the physical layout and cabling of the network", "To provide a logical address for network routing", "To uniquely identify a network interface controller at the data link layer"],
-        oT: ["தொடர்புக்குப் பயன்படுத்தப்படும் வலையமைப்பு நெறிமுறையைக் குறிப்பிட", "வலையமைப்பின் இயற்பியல் அமைப்பு மற்றும் கேபிளிங்கை வரையறுக்க", "வலையமைப்பு ரூட்டிங்கிற்கான தர்க்க முகவரியை வழங்க", "தரவு இணைப்பு அடுக்கில் நெட்வொர்க் இன்டர்ஃபேஸ் கட்டுப்படுத்தியைத் தனித்துவமாக அடையாளம் காண"],
-        a: 3,
-        exp: "A MAC address is a unique physical identifier assigned by the manufacturer to a NIC, operating at Layer 2 (Data Link Layer) of the OSI model."
-    },
-    // 37 (a: 0)
-    {
-        qE: "At which layer of the OSI model do IP addresses operate to provide logical addressing for routing across networks?",
-        qT: "வலையமைப்புகளுக்கு இடையே ரூட்டிங் செய்வதற்கான தர்க்க முகவரியை வழங்கும் IP முகவரிகள் OSI மாதிரியின் எந்த அடுக்கில் செயல்படுகின்றன?",
-        oE: ["Layer 3", "Layer 1", "Layer 2", "Layer 4"],
-        oT: ["அடுக்கு 3", "அடுக்கு 1", "அடுக்கு 2", "அடுக்கு 4"],
-        a: 0,
-        exp: "IP addresses operate at Layer 3 (Network Layer) for logical addressing and routing, whereas MAC addresses operate at Layer 2 (Data Link Layer)."
-    },
-    // 38 (a: 1)
-    {
-        qE: "Which scientist is considered the father of modern computer science and artificial intelligence, famous for the Turing Machine concept?",
-        qT: "டூரிங் இயந்திரக் கருத்திற்குப் புகழ்பெற்றவரும், நவீன கணினி அறிவியல் மற்றும் செயற்கை நுண்ணறிவின் தந்தையாகக் கருதப்படுபவரும் யார்?",
-        oE: ["Charles Babbage", "Alan Turing", "John von Neumann", "Howard Aiken"],
-        oT: ["சார்லஸ் பாபேஜ்", "ஆலன் டூரிங்", "ஜான் வான் நியூமன்", "ஹோவர்ட் ஐகன்"],
+        qE: "Which Independence Day did India celebrate on 15 August 2026?",
+        qT: "ஆகஸ்ட் 15, 2026 அன்று இந்தியா தனது எத்தனையாவது சுதந்திர தினத்தைக் கொண்டாடியது?",
+        oE: ["79th", "80th", "81st", "78th"],
+        oT: ["79வது", "80வது", "81வது", "78வது"],
         a: 1,
-        exp: "Alan Turing is celebrated as the father of modern computer science and AI for his Turing Machine concept."
+        exp: "India celebrated its 80th Independence Day on 15 August 2026, completing 79 years of independence."
     },
-    // 39 (a: 2)
+
+    // Block 10 (1, 2, 0, 3)
+    // 37 (a: 1)
     {
-        qE: "Which computer built by John Atanasoff and Clifford Berry was the first automatic electronic digital computer?",
-        qT: "ஜான் அடானாசோஃப் மற்றும் கிளிஃபோர்ட் பெர்ரி ஆகியோரால் உருவாக்கப்பட்ட முதல் தானியங்கி மின்னணு டிஜிட்டல் கணினி எது?",
-        oE: ["Harvard Mark I", "UNIVAC", "Atanasoff-Berry Computer", "Analytical Engine"],
-        oT: ["ஹார்வர்ட் மார்க் I", "யுனிவாக்", "அடானாசோஃப்-பெர்ரி கணினி", "பகுப்பாய்வு இயந்திரம்"],
+        qE: "What was the theme of India's 80th Independence Day 2026?",
+        qT: "இந்தியாவின் 80வது சுதந்திர தினம் 2026-இன் கருப்பொருள் என்ன?",
+        oE: ["Restoring Land, Restoring Hope", "Yuva Shakti For Viksit Bharat@2047", "Nation First, Always First", "Sport is Just the Beginning"],
+        oT: ["நிலத்தை மீட்டெடுத்தல், நம்பிக்கையை மீட்டெடுத்தல்", "விக்சித் பாரத்@2047-க்கான யுவ சக்தி", "தேசமே முதன்மை", "விளையாட்டு வெறும் தொடக்கமே"],
+        a: 1,
+        exp: "The theme of the 80th Independence Day 2026 was 'Yuva Shakti For Viksit Bharat@2047'."
+    },
+    // 38 (a: 2)
+    {
+        qE: "For how many consecutive times had Prime Minister Narendra Modi hoisted the National Flag at the Red Fort on 15 August 2026?",
+        qT: "ஆகஸ்ட் 15, 2026 அன்று பிரதமர் நரேந்திர மோடி செங்கோட்டையில் எத்தனையாவது முறையாக தேசியக் கொடியை ஏற்றினார்?",
+        oE: ["11th time", "12th time", "13th time", "17th time"],
+        oT: ["11வது முறை", "12வது முறை", "13வது முறை", "17வது முறை"],
         a: 2,
-        exp: "The Atanasoff-Berry Computer (ABC) was the first automatic electronic digital computer."
+        exp: "PM Modi hoisted the flag at Red Fort for the 13th time (delivering a 75-minute speech); Jawaharlal Nehru holds the record at 17 times."
+    },
+    // 39 (a: 0)
+    {
+        qE: "What seven-pillar framework (7 Streams of Strength) was announced by Prime Minister Narendra Modi during the 80th Independence Day 2026?",
+        qT: "80வது சுதந்திர தினம் 2026-இன் போது பிரதமர் நரேந்திர மோடியால் அறிவிக்கப்பட்ட 7 தூண்கள் கொண்ட கட்டமைப்பின் பெயர் என்ன?",
+        oE: ["Sapt Dhara", "Suryapath", "Samudra Manthan", "Surya Sarovar"],
+        oT: ["சப்த தாரா", "சூர்யபத்", "சமுத்திர மந்தன்", "சூர்ய சரோவர்"],
+        a: 0,
+        exp: "PM Modi announced 'Sapt Dhara' (7 Streams of Strength) and free coaching for competitions during his 80th Independence Day address."
     },
     // 40 (a: 3)
     {
-        qE: "Which IEEE standard is used for broadband wireless access technology such as WiMAX?",
-        qT: "வைமாக்ஸ் போன்ற அகண்ட அலைவரிசை கம்பியில்லா அணுகல் தொழில்நுட்பத்திற்குப் பயன்படுத்தப்படும் IEEE தரநிலை எது?",
-        oE: ["IEEE 802.3", "IEEE 802.11", "IEEE 802.15", "IEEE 802.16"],
-        oT: ["IEEE 802.3", "IEEE 802.11", "IEEE 802.15", "IEEE 802.16"],
+        qE: "During which period was the 5th Har Ghar Tiranga 2026 campaign observed under the Ministry of Culture?",
+        qT: "மத்திய கலாச்சார அமைச்சகத்தின் கீழ் 5வது ஹர் கர் திரங்கா 2026 பிரச்சாரம் எந்தக் காலகட்டத்தில் அனுசரிக்கப்பட்டது?",
+        oE: ["1–15 August", "13–15 August", "10–20 August", "9–17 August"],
+        oT: ["ஆகஸ்ட் 1–15", "ஆகஸ்ட் 13–15", "ஆகஸ்ட் 10–20", "ஆகஸ்ட் 9–17"],
         a: 3,
-        exp: "IEEE 802.16 is the standard for broadband wireless access (WiMAX)."
+        exp: "The 5th Har Ghar Tiranga 2026 campaign was observed from 9–17 August, focusing on the 150th Anniversary of Vande Mataram."
     },
-    // 41 (a: 0)
+
+    // Block 11 (2, 0, 1, 3)
+    // 41 (a: 2)
     {
-        qE: "What does the computer speed unit 'MIPS' stand for?",
-        qT: "கணினி வேகத்தை அளவிடும் 'MIPS' என்ற அலகின் விரிவாக்கம் என்ன?",
-        oE: ["Millions of Instructions Per Second", "Mega Information Processing Speed", "Multiple Integrated Program Steps", "Microprocessor Internal Processing System"],
-        oT: ["வினாடிக்கு மில்லியன் கட்டளைகள்", "மெகா தகவல் செயலாக்க வேகம்", "பல ஒருங்கிணைந்த நிரல் படிகள்", "நுண்செயலி உள் செயலாக்க அமைப்பு"],
-        a: 0,
-        exp: "Computer speed is typically measured in MIPS (Millions of Instructions Per Second) or FLOPS (Floating-point Operations Per Second)."
-    },
-    // 42 (a: 1)
-    {
-        qE: "In which year was the Intel 80386 microprocessor launched?",
-        qT: "இன்டெல் 80386 நுண்செயலி எந்த ஆண்டு அறிமுகப்படுத்தப்பட்டது?",
-        oE: ["1971", "1985", "1960", "1945"],
-        oT: ["1971", "1985", "1960", "1945"],
-        a: 1,
-        exp: "While the Intel 4004 was released in 1971, the Intel 80386 was launched in 1985."
-    },
-    // 43 (a: 2)
-    {
-        qE: "Which early electronic computer used binary representation rather than decimal representation along with stored programs?",
-        qT: "தசம பிரதிநிதித்துவத்திற்குப் பதிலாக இரும பிரதிநிதித்துவத்தையும் சேமிக்கப்பட்ட நிரல்களையும் பயன்படுத்திய ஆரம்பகால மின்னணுக் கணினி எது?",
-        oE: ["Harvard Mark I", "Analytical Engine", "EDVAC", "Pascaline"],
-        oT: ["ஹார்வர்ட் மார்க் I", "பகுப்பாய்வு இயந்திரம்", "எட்வாக்", "பாஸ்கலைன்"],
+        qE: "What was the name of the global relay of the Indian National Flag launched under Har Ghar Tiranga 2026?",
+        qT: "ஹர் கர் திரங்கா 2026-இன் கீழ் தொடங்கப்பட்ட இந்திய தேசியக் கொடியின் உலகளாவிய தொடர் ஓட்டத்தின் பெயர் என்ன?",
+        oE: ["Sapt Dhara Tiranga", "Vande Mataram Relay", "Suryapath Tiranga", "Azadi Tiranga"],
+        oT: ["சப்த தாரா திரங்கா", "வந்தே மாதரம் தொடர் ஓட்டம்", "சூர்யபத் திரங்கா", "ஆசாதி திரங்கா"],
         a: 2,
-        exp: "EDVAC (Electronic Discrete Variable Automatic Computer) was one of the earliest electronic computers to use binary representation and stored programs."
+        exp: "'Suryapath Tiranga' was the global relay initiative of the Indian National Flag under Har Ghar Tiranga 2026."
+    },
+    // 42 (a: 0)
+    {
+        qE: "Who among the following received the Dronacharya Award (Lifetime) 2025 in Boxing?",
+        qT: "குத்துச்சண்டை பிரிவில் 2025 துரோணாச்சாரியார் வாழ்நாள் சாதனையாளர் விருதைப் பெற்றவர் யார்?",
+        oE: ["Dharmendra Singh Yadav", "Chhote Lal Yadav", "Parveer Singh", "Virender Kumar"],
+        oT: ["தர்மேந்திர சிங் யாதவ்", "சோட்டே லால் யாதவ்", "பர்வீர் சிங்", "வீரேந்தர் குமார்"],
+        a: 0,
+        exp: "Dharmendra Singh Yadav (Boxing) and Virender Kumar (Wrestling) won Dronacharya Lifetime Awards, while Chhote Lal Yadav won the regular Dronacharya Award in Boxing."
+    },
+    // 43 (a: 1)
+    {
+        qE: "Which country topped the medal tally of the 23rd Commonwealth Games 2026 with 171 total medals?",
+        qT: "மொத்தம் 171 பதக்கங்களுடன் 23வது காமன்வெல்த் விளையாட்டுப் போட்டிகள் 2026 பதக்கப் பட்டியலில் முதலிடம் பிடித்த நாடு எது?",
+        oE: ["England", "Australia", "Canada", "India"],
+        oT: ["இங்கிலாந்து", "ஆஸ்திரேலியா", "கனடா", "இந்தியா"],
+        a: 1,
+        exp: "Australia topped the CWG 2026 medal tally with 171 medals (70 Gold, 45 Silver, 56 Bronze)."
     },
     // 44 (a: 3)
     {
-        qE: "Which statement is true regarding a Local Area Network (LAN) setup?",
-        qT: "உள்ளூர் பகுதி வலையமைப்பு அமைப்பைப் பொறுத்தவரை பின்வரும் எந்தக் கூற்று சரியானது?",
-        oE: ["LAN cannot share printers or files between devices", "LAN is used to connect computers across continents", "LAN requires satellite communication", "LAN connects computers within a limited area like a home or office"],
-        oT: ["LAN சாதனங்களுக்கு இடையே அச்சுப்பொறிகள் அல்லது கோப்புகளைப் பகிர முடியாது", "LAN கண்டங்களுக்கு இடையே கணினிகளை இணைக்கப் பயன்படுகிறது", "LAN-க்கு செயற்கைக்கோள் தொடர்பு தேவைப்படுகிறது", "LAN வீடு அல்லது அலுவலகம் போன்ற வரையறுக்கப்பட்ட பகுதிக்குள் கணினிகளை இணைக்கிறது"],
+        qE: "Which country will host the 75th Miss Universe event where Kaziah Liz Mejo will represent India?",
+        qT: "கசியா லிஸ் மேஜோ இந்தியாவைப் பிரதிநிதித்துவப்படுத்தவுள்ள 75வது மிஸ் யுனிவர்ஸ் போட்டி எங்கு நடைபெறவுள்ளது?",
+        oE: ["India", "Scotland", "Italy", "Puerto Rico"],
+        oT: ["இந்தியா", "ஸ்காட்லாந்து", "இத்தாலி", "புவேர்ட்டோ ரிக்கோ"],
         a: 3,
-        exp: "A LAN connects computers within a limited area using Ethernet or Wi-Fi and efficiently shares resources like printers and files."
+        exp: "Kaziah Liz Mejo will represent India at the 75th Miss Universe event in Puerto Rico (USA)."
     },
+
+    // Extra 1 Standard MCQ (a: 0)
     // 45 (a: 0)
     {
-        qE: "Which Indian organisation developed the 'VEGA' series of indigenous microprocessors?",
-        qT: "உள்நாட்டு 'வேகா' வரிசை நுண்செயலிகளை உருவாக்கிய இந்திய நிறுவனம் எது?",
-        oE: ["C-DAC", "IIT Madras", "ISRO", "BEL"],
-        oT: ["சி-டாக்", "ஐஐடி மெட்ராஸ்", "இஸ்ரோ", "பிஇஎல்"],
+        qE: "How many athletes represented India at the 23rd Commonwealth Games 2026 in Glasgow?",
+        qT: "கிளாஸ்கோவில் நடைபெற்ற 23வது காமன்வெல்த் விளையாட்டுப் போட்டிகள் 2026-இல் இந்தியாவிலிருந்து எத்தனை வீரர்கள் பங்கேற்றனர்?",
+        oE: ["122", "101", "110", "140"],
+        oT: ["122", "101", "110", "140"],
         a: 0,
-        exp: "The VEGA series of indigenous processors was developed by C-DAC, whereas SHAKTI was developed by IIT Madras."
+        exp: "A total of 122 athletes participated from India at the 23rd Commonwealth Games 2026."
     },
 
     // ================= 5 STATEMENT-BASED QUESTIONS (Q46 - Q50) =================
     // 46 (a: 0 - Only 1)
     {
-        qE: "Consider the following statements:\n1. The first generation of computers used vacuum tubes, which were bulky and heat-generating.\n2. The transistor in the second generation made computers larger, slower, and more expensive.",
-        qT: "பின்வரும் கூற்றுகளைக் கவனியுங்கள்:\n1. முதல் தலைமுறைக் கணினிகள் பெரியதாகவும் வெப்பத்தை உருவாக்குவதாகவும் இருந்த வெற்றிடக் குழாய்களைப் பயன்படுத்தின.\n2. இரண்டாம் தலைமுறையில் பயன்படுத்தப்பட்ட டிரான்சிஸ்டர் கணினிகளைப் பெரியதாகவும், மெதுவானதாகவும், அதிக விலையுள்ளதாகவும் மாற்றியது.",
+        qE: "Consider the following statements:\n1. India has the highest number of Ramsar Sites in Asia.\n2. Uttar Pradesh has the highest number of Ramsar Sites in India.",
+        qT: "பின்வரும் கூற்றுகளைக் கவனியுங்கள்:\n1. ஆசியாவிலேயே அதிக எண்ணிக்கையிலான ராம்சார் தளங்களை இந்தியா கொண்டுள்ளது.\n2. இந்தியாவில் அதிக எண்ணிக்கையிலான ராம்சார் தளங்களை உத்தரப் பிரதேசம் கொண்டுள்ளது.",
         oE: ["Only 1", "Only 2", "Both 1 and 2", "Neither 1 nor 2"],
         oT: ["1 மட்டும்", "2 மட்டும்", "1 மற்றும் 2 இரண்டும்", "1 மற்றும் 2 இரண்டும் இல்லை"],
         a: 0,
-        exp: "Statement 1 is correct. Statement 2 is incorrect because transistors made second-generation computers smaller, faster, cheaper, and more reliable."
+        exp: "Statement 1 is correct. Statement 2 is incorrect because Tamil Nadu (20 sites) has the highest number in India, followed by Uttar Pradesh (10 sites)."
     },
     // 47 (a: 1 - Only 2)
     {
-        qE: "Consider the following statements:\n1. Accuracy guarantees zero errors in computer output even when the input is flawed.\n2. 'No IQ' means a computer cannot perform tasks without explicit instructions from a user or programmer.",
-        qT: "பின்வரும் கூற்றுகளைக் கவனியுங்கள்:\n1. உள்ளீடு தவறாக இருந்தாலும் கணினி வெளியீட்டில் பிழைகள் இல்லை என்பதைத் துல்லியம் உறுதி செய்கிறது.\n2. 'No IQ' என்பது பயனர் அல்லது நிரலாளரின் தெளிவான கட்டளைகள் இன்றி கணினியால் பணிகளைச் செய்ய முடியாது என்பதைக் குறிக்கிறது.",
+        qE: "Consider the following statements:\n1. Four sportspersons were awarded the Major Dhyan Chand Khel Ratna Award for the year 2025.\n2. No sportsperson was awarded the Major Dhyan Chand Khel Ratna Award for the year 2025.",
+        qT: "பின்வரும் கூற்றுகளைக் கவனியுங்கள்:\n1. 2025-ஆம் ஆண்டிற்கான மேஜர் தயான் சந்த் கேல் ரத்னா விருது நான்கு வீரர்களுக்கு வழங்கப்பட்டது.\n2. 2025-ஆம் ஆண்டிற்கான மேஜர் தயான் சந்த் கேல் ரத்னா விருது யாருக்கும் வழங்கப்படவில்லை.",
         oE: ["Only 1", "Only 2", "Both 1 and 2", "Neither 1 nor 2"],
         oT: ["1 மட்டும்", "2 மட்டும்", "1 மற்றும் 2 இரண்டும்", "1 மற்றும் 2 இரண்டும் இல்லை"],
         a: 1,
-        exp: "Statement 1 is incorrect due to the GIGO principle (flawed input produces flawed output). Statement 2 is correct."
+        exp: "Statement 1 is incorrect (4 winners—Gukesh D, Harmanpreet Singh, Praveen Kumar, Manu Bhaker—were for 2024). Statement 2 is correct: None for 2025."
     },
     // 48 (a: 2 - Both 1 and 2)
     {
-        qE: "Consider the following statements:\n1. IEEE 802.11 is the standard used for wireless Wi-Fi networks.\n2. ENIAC was a first-generation general-purpose fully electronic digital computer built in 1945.",
-        qT: "பின்வரும் கூற்றுகளைக் கவனியுங்கள்:\n1. IEEE 802.11 என்பது கம்பியில்லா வைஃபை வலையமைப்புகளுக்குப் பயன்படுத்தப்படும் தரநிலையாகும்.\n2. எனியாக் என்பது 1945-இல் உருவாக்கப்பட்ட முதல் தலைமுறை பொது-நோக்க முழு மின்னணு டிஜிட்டல் கணினியாகும்.",
+        qE: "Consider the following statements:\n1. At CWG 2026, Harsh Singh won India's first male Judo Gold medal.\n2. At CWG 2026, Lovlina Borgohain won a Silver medal in Women's 75kg Boxing.",
+        qT: "பின்வரும் கூற்றுகளைக் கவனியுங்கள்:\n1. 2026 காமன்வெல்த் போட்டிகளில் ஹர்ஷ் சிங் ஆடவர் ஜூடோ பிரிவில் இந்தியாவின் முதல் தங்கப் பதக்கத்தை வென்றார்.\n2. 2026 காமன்வெல்த் போட்டிகளில் மகளிர் 75 கிலோ குத்துச்சண்டை பிரிவில் லவ்லினா போர்கோஹெய்ன் வெள்ளிப் பதக்கம் வென்றார்.",
         oE: ["Only 1", "Only 2", "Both 1 and 2", "Neither 1 nor 2"],
         oT: ["1 மட்டும்", "2 மட்டும்", "1 மற்றும் 2 இரண்டும்", "1 மற்றும் 2 இரண்டும் இல்லை"],
         a: 2,
@@ -743,21 +766,21 @@ const baseQuizData = [
     },
     // 49 (a: 3 - Neither 1 nor 2)
     {
-        qE: "Consider the following statements:\n1. CD stands for Central Disc and permanently stores the computer's operating system.\n2. A Wide Area Network (WAN) is smaller in geographical coverage than a Metropolitan Area Network (MAN).",
-        qT: "பின்வரும் கூற்றுகளைக் கவனியுங்கள்:\n1. CD என்பது சென்ட்ரல் டிஸ்க் என்பதைக் குறிக்கிறது மற்றும் கணினியின் இயக்க முறைமையை நிரந்தரமாகச் சேமிக்கிறது.\n2. பரந்த பகுதி வலையமைப்பு (WAN) புவியியல் பரப்பளவில் மெட்ரோபாலிட்டன் பகுதி வலையமைப்பை (MAN) விடச் சிறியது.",
+        qE: "Consider the following statements:\n1. Bhadla Solar Park, India's largest solar park, is located in Madhya Pradesh.\n2. The Pradhan Mantri Surya Sarovar Yojana has a total outlay of ₹84,084 crore.",
+        qT: "பின்வரும் கூற்றுகளைக் கவனியுங்கள்:\n1. இந்தியாவின் மிகப்பெரிய சூரிய பூங்காவான பாட்லா சூரிய பூங்கா மத்தியப் பிரதேசத்தில் அமைந்துள்ளது.\n2. பிரதம மந்திரி சூர்ய சரோவர் யோஜனாவின் மொத்த நிதி ஒதுக்கீடு ₹84,084 கோடி ஆகும்.",
         oE: ["Only 1", "Only 2", "Both 1 and 2", "Neither 1 nor 2"],
         oT: ["1 மட்டும்", "2 மட்டும்", "1 மற்றும் 2 இரண்டும்", "1 மற்றும் 2 இரண்டும் இல்லை"],
         a: 3,
-        exp: "Both statements are incorrect. CD stands for Compact Disc (not Central Disc), and a WAN covers larger distances (countries/continents) than a MAN (a city)."
+        exp: "Both statements are incorrect. Bhadla Solar Park is in Rajasthan, and PM-SSY's outlay is ₹5,070 crore (₹84,084 crore is for Samudra Manthan)."
     },
     // 50 (a: 1 - Only 2)
     {
-        qE: "Consider the following statements:\n1. A Graphics Processing Unit (GPU) acts as the main brain of the computer to execute all operating system instructions.\n2. A MAC address operates at the Data Link Layer (Layer 2) of the OSI model.",
-        qT: "பின்வரும் கூற்றுகளைக் கவனியுங்கள்:\n1. அனைத்து இயக்க முறைமை கட்டளைகளையும் செயல்படுத்தும் கணினியின் முதன்மை மூளையாக கிராபிக்ஸ் செயலாக்க அலகு செயல்படுகிறது.\n2. MAC முகவரி OSI மாதிரியின் தரவு இணைப்பு அடுக்கில் (அடுக்கு 2) செயல்படுகிறது.",
+        qE: "Consider the following statements:\n1. On 15 August 2026, India completed 80 years of independence.\n2. Vande Mataram was sung for the first time at the Red Fort during the 80th Independence Day celebrations.",
+        qT: "பின்வரும் கூற்றுகளைக் கவனியுங்கள்:\n1. ஆகஸ்ட் 15, 2026 அன்று இந்தியா 80 ஆண்டு கால சுதந்திரத்தை நிறைவு செய்தது.\n2. 80வது சுதந்திர தினக் கொண்டாட்டத்தின் போது செங்கோட்டையில் முதல் முறையாக வந்தே மாதரம் பாடப்பட்டது.",
         oE: ["Only 1", "Only 2", "Both 1 and 2", "Neither 1 nor 2"],
         oT: ["1 மட்டும்", "2 மட்டும்", "1 மற்றும் 2 இரண்டும்", "1 மற்றும் 2 இரண்டும் இல்லை"],
         a: 1,
-        exp: "Statement 1 is incorrect because the CPU acts as the brain of the computer, while the GPU is specialized for rendering images and video. Statement 2 is correct."
+        exp: "Statement 1 is incorrect because on its 80th Independence Day (15 August 2026), India completed 79 years of independence. Statement 2 is correct."
     }
 ];
 let quizData = [];
